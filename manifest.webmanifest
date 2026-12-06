@@ -1,0 +1,9 @@
+{
+  "name": "Sezable.ai \u2014 AI Content Studio",
+  "short_name": "Sezable.ai",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d19",
+  "theme_color": "#080d19",
+  "description": "Your AI-powered content creation workspace."
+}
