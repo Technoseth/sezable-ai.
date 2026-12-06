@@ -2,132 +2,144 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080d19">
-<meta name="description" content="Sezable.ai — your AI content creation studio.">
+<meta name="description" content="Sezable.ai — AI Shorts studio">
 <link rel="manifest" href="manifest.webmanifest">
-<title>Sezable.ai — AI Content Studio</title>
+<title>Sezable.ai — AI Shorts Studio</title>
 <style>
-:root{--bg:#080d19;--panel:#101a2b;--panel2:#13223a;--line:#203654;--blue:#16a7ff;--blue2:#0878d1;--text:#f3f8ff;--muted:#9bb0c9;--green:#39dba5;--radius:18px}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#102c50 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
-button,input,textarea,select{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.sidebar{border-right:1px solid var(--line);padding:24px 16px;background:#090f1c;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:22px;letter-spacing:-.7px;padding:4px 10px 28px}.bolt{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#27c0ff,#0874dd);display:grid;place-items:center;color:#001426;font-size:21px}.nav-label{color:#66809e;text-transform:uppercase;font-size:10px;font-weight:800;letter-spacing:1.5px;padding:12px 12px 8px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#a9bdd4;text-align:left;padding:11px 12px;border-radius:11px;display:flex;gap:12px;align-items:center}.nav button:hover,.nav button.active{background:#102744;color:#fff}.nav button.active{box-shadow:inset 3px 0 var(--blue)}.nav .ico{width:20px;text-align:center;color:#5fc3ff}.side-bottom{position:absolute;bottom:18px;left:16px;right:16px;background:#101d30;border:1px solid var(--line);padding:14px;border-radius:14px;color:var(--muted);font-size:12px}.main{min-width:0;padding:28px clamp(16px,4vw,48px) 60px;max-width:1500px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px;gap:16px}.crumb{color:var(--muted);font-size:13px}.avatar{width:38px;height:38px;border-radius:50%;background:#14365a;border:1px solid #28639a;display:grid;place-items:center;color:#9cdbff;font-weight:800}.eyebrow{color:#55bfff;font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.hero{padding:30px;border:1px solid #1c4770;border-radius:24px;background:linear-gradient(115deg,#102b49,#0b1729 70%);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#0878d1;filter:blur(110px);opacity:.22;right:-70px;top:-100px}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-1.8px;margin:10px 0}.hero p{color:#b1c5dc;max-width:570px;margin:0 0 20px}.btn{border:0;border-radius:11px;padding:11px 16px;font-weight:750;color:#001321;background:linear-gradient(135deg,#35c3ff,#0785e8);box-shadow:0 8px 24px #0089e633}.btn.secondary{background:#142944;color:#d9edff;border:1px solid #2b4a6c;box-shadow:none}.btn.ghost{background:transparent;color:#a9c4df;border:1px solid var(--line);box-shadow:none}.btn.small{padding:8px 11px;font-size:12px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:30px 0 14px;gap:12px}.section-head h2{margin:0;font-size:19px;letter-spacing:-.4px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.tool,.stat,.panel{background:linear-gradient(145deg,#111e31,#0e1828);border:1px solid var(--line);border-radius:var(--radius);padding:18px}.tool{transition:.18s;cursor:pointer}.tool:hover{transform:translateY(-2px);border-color:#277ab4;background:#12233a}.tool-icon{width:42px;height:42px;border-radius:13px;background:#12365a;color:#64caff;display:grid;place-items:center;font-size:20px;margin-bottom:13px}.tool h3{margin:0 0 5px;font-size:15px}.tool p{margin:0;color:var(--muted);font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.stat span{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:25px;margin-top:4px}.page{display:none}.page.active{display:block}.form-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel h2,.panel h3{margin-top:0}.field{display:grid;gap:7px;margin:14px 0}.field label{font-size:12px;color:#b4c9df;font-weight:700}.field input,.field textarea,.field select{width:100%;background:#091321;border:1px solid #294361;border-radius:11px;padding:12px;color:#eff8ff;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #16a7ff20}.field textarea{min-height:110px;resize:vertical}.hint{font-size:11px;color:#819bb7}.notice{padding:12px 14px;border-radius:12px;background:#102844;border:1px solid #23517c;color:#b9dfff;font-size:12px;margin:14px 0}.result{white-space:pre-wrap;background:#091321;border:1px solid #28425f;border-radius:12px;padding:15px;color:#dcecff;min-height:110px;font-size:13px}.project{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #1d3048}.project:last-child{border:0}.tag{font-size:10px;color:#77d3ff;background:#123252;padding:4px 8px;border-radius:99px}.empty{color:var(--muted);padding:22px;text-align:center;border:1px dashed #2b4665;border-radius:14px}.mobile-menu{display:none}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#dff5ff;color:#05203a;padding:10px 16px;border-radius:10px;font-weight:700;box-shadow:0 8px 35px #0008;display:none;z-index:9}.footer-note{color:#7189a5;font-size:11px;margin-top:24px}
-@media(max-width:900px){.app{grid-template-columns:1fr}.sidebar{height:auto;position:sticky;z-index:5;padding:10px 14px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:4px 4px 10px}.nav-label,.side-bottom{display:none}.nav{display:flex;overflow:auto;gap:4px}.nav button{white-space:nowrap;padding:8px 10px;font-size:12px}.main{padding:18px 14px 50px}.topbar{margin-bottom:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.form-grid{grid-template-columns:1fr}}
-@media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:9px}.tool{padding:13px}.hero{padding:22px}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:20px}.section-head{margin-top:23px}.nav button{font-size:11px}.nav .ico{display:none}}
+:root{--bg:#080d19;--panel:#101a2b;--panel2:#13243b;--line:#203654;--blue:#16a7ff;--text:#f3f8ff;--muted:#9bb0c9;--green:#39dba5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#102c50 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.sidebar{background:#090f1c;border-right:1px solid var(--line);padding:22px 15px;position:sticky;top:0;height:100vh}.brand{font-weight:850;font-size:22px;padding:5px 10px 25px}.bolt{display:inline-grid;place-items:center;background:linear-gradient(135deg,#27c0ff,#0874dd);color:#001426;border-radius:10px;width:32px;height:32px;margin-right:8px}.nav-label{color:#66809e;font-size:10px;font-weight:800;letter-spacing:1.5px;padding:12px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#a9bdd4;text-align:left;padding:11px;border-radius:10px}.nav button.active,.nav button:hover{background:#102744;color:white}.side-bottom{position:absolute;bottom:18px;left:15px;right:15px;background:var(--panel);border:1px solid var(--line);padding:13px;border-radius:13px;color:var(--muted);font-size:12px}.main{min-width:0;padding:28px clamp(15px,4vw,48px) 60px;max-width:1450px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;color:var(--muted);font-size:13px}.avatar{background:#14365a;border:1px solid #28639a;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;color:#9cdbff;font-weight:800}.page{display:none}.page.active{display:block}.hero,.panel,.tool,.stat{background:linear-gradient(145deg,#111e31,#0e1828);border:1px solid var(--line);border-radius:18px;padding:19px}.hero{padding:30px;background:linear-gradient(115deg,#102b49,#0b1729 70%);border-color:#1c4770}.eyebrow{color:#55bfff;font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:10px 0}.hero p,.muted{color:var(--muted)}.btn{border:0;border-radius:10px;padding:11px 16px;font-weight:750;color:#001321;background:linear-gradient(135deg,#35c3ff,#0785e8)}.btn.secondary{background:#142944;color:#d9edff;border:1px solid #2b4a6c}.btn:disabled{opacity:.5;cursor:not-allowed}.section-head{display:flex;justify-content:space-between;align-items:end;margin:27px 0 13px}.section-head h2{margin:0;font-size:19px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.tool{cursor:pointer}.tool:hover{border-color:#277ab4}.tool-icon{font-size:24px;margin-bottom:8px}.tool h3{margin:0 0 5px}.tool p,.hint{color:var(--muted);font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:15px}.stat span{font-size:12px;color:var(--muted)}.stat strong{display:block;font-size:23px}.form-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:15px}.field{display:grid;gap:7px;margin:13px 0}.field label{font-size:12px;color:#b4c9df;font-weight:700}.field input,.field select,.field textarea{width:100%;background:#091321;border:1px solid #294361;border-radius:10px;padding:12px;color:#eff8ff}.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #16a7ff55;border-color:var(--blue)}.field textarea{min-height:100px}.style-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.style-option{display:flex;align-items:center;gap:9px;padding:11px;border:1px solid #294361;background:#0b1727;border-radius:11px;color:#dcecff;cursor:pointer}.style-option:has(input:checked){border-color:var(--blue);background:#102b49}.style-option input{accent-color:#16a7ff}.notice{padding:12px 14px;border-radius:11px;background:#102844;border:1px solid #23517c;color:#b9dfff;font-size:12px;margin:14px 0}.warning{background:#302512;border-color:#71531b;color:#f4d99a}.project{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #1d3048}.tag{font-size:10px;color:#77d3ff;background:#123252;padding:4px 8px;border-radius:99px;white-space:nowrap}.empty{color:var(--muted);padding:20px;text-align:center;border:1px dashed #2b4665;border-radius:12px}.result{white-space:pre-wrap;background:#091321;border:1px solid #28425f;border-radius:12px;padding:14px;min-height:80px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#dff5ff;color:#05203a;padding:10px 16px;border-radius:10px;font-weight:700;display:none;z-index:10}.footer-note{color:#7189a5;font-size:11px;margin-top:22px}
+@media(max-width:850px){.app{grid-template-columns:1fr}.sidebar{height:auto;position:sticky;z-index:5;padding:9px 12px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:3px 4px 8px}.nav-label,.side-bottom{display:none}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:8px 10px;font-size:12px}.main{padding:17px 13px 45px}.grid{grid-template-columns:repeat(2,1fr)}.form-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.grid{gap:8px}.tool{padding:13px}.hero{padding:21px}.stats{gap:7px}.stat{padding:11px}.stat strong{font-size:19px}.style-grid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
 <div class="app">
 <aside class="sidebar">
-  <div class="brand"><div class="bolt">ϟ</div> Sezable<span style="color:#20aaff">.ai</span></div>
-  <div class="nav-label">Workspace</div>
-  <nav class="nav" id="nav">
-    <button class="active" data-page="home"><span class="ico">⌂</span>Dashboard</button>
-    <button data-page="youtube"><span class="ico">▶</span>YouTube to Shorts</button>
-    <button data-page="faceless"><span class="ico">✦</span>Faceless Creator</button>
-    <button data-page="scripts"><span class="ico">▤</span>Script Studio</button>
-    <button data-page="library"><span class="ico">▣</span>My Projects</button>
-  </nav>
-  <div class="nav-label" style="margin-top:22px">Manage</div>
-  <nav class="nav"><button data-page="settings"><span class="ico">⚙</span>Settings & integrations</button></nav>
-  <div class="side-bottom"><b style="color:#d9edff">Sezable.ai starter</b><br>Local demo workspace. Connect AI services to enable real generation.</div>
+ <div class="brand"><span class="bolt">ϟ</span>Sezable<span style="color:#20aaff">.ai</span></div>
+ <div class="nav-label">WORKSPACE</div>
+ <nav class="nav">
+  <button class="active" data-page="home">⌂ Dashboard</button>
+  <button data-page="youtube">▶ YouTube to Shorts</button>
+  <button data-page="faceless">✦ Faceless Creator</button>
+  <button data-page="scripts">▤ Script Studio</button>
+  <button data-page="library">▣ My Projects</button>
+  <button data-page="settings">⚙ Settings</button>
+ </nav>
+ <div class="side-bottom"><b style="color:#d9edff">Sezable.ai</b><br>AI Shorts workspace · Early build</div>
 </aside>
 <main class="main">
-  <div class="topbar"><div class="crumb">Workspace / <b id="crumb">Dashboard</b></div><div class="avatar">S</div></div>
-  <section class="page active" id="page-home">
-    <div class="hero"><div class="eyebrow">Your AI content studio</div><h1>Create content.<br><span style="color:#38baff">Keep your face off camera.</span></h1><p>Turn ideas into short-form content, plan videos and organize every project from one workspace.</p><button class="btn" data-go="faceless">＋ Create content</button></div>
-    <div class="stats">
-      <div class="stat"><span>Projects saved</span><strong id="stat-projects">0</strong></div>
-      <div class="stat"><span>Draft scripts</span><strong id="stat-scripts">0</strong></div>
-      <div class="stat"><span>Generation mode</span><strong style="font-size:17px;color:#52c5ff">Demo</strong></div>
-    </div>
-    <div class="section-head"><div><h2>Choose a creation tool</h2><p>Start with a link or an idea.</p></div></div>
-    <div class="grid">
-      <div class="tool" data-go="youtube"><div class="tool-icon">▶</div><h3>YouTube to Shorts</h3><p>Turn a source video into short-form content ideas and clips.</p></div>
-      <div class="tool" data-go="faceless"><div class="tool-icon">✦</div><h3>Faceless video</h3><p>Build a video concept from a topic or prompt.</p></div>
-      <div class="tool" data-go="scripts"><div class="tool-icon">▤</div><h3>AI script studio</h3><p>Draft hooks, narration and captions.</p></div>
-    </div>
-    <div class="section-head"><div><h2>Recent projects</h2><p>Your saved work appears here.</p></div><button class="btn secondary small" data-go="library">View all</button></div>
-    <div class="panel" id="recent"><div class="empty">No projects yet. Create your first idea.</div></div>
-  </section>
+ <div class="topbar"><div>Workspace / <b id="crumb">Dashboard</b></div><div class="avatar">S</div></div>
 
-  <section class="page" id="page-youtube">
-    <div class="eyebrow">Repurpose content</div><h1 style="margin:5px 0 8px">YouTube to Shorts</h1><p style="color:var(--muted);margin-top:0">Paste a link to start a repurposing project for a video you own or have permission to use.</p>
-    <div class="form-grid">
-      <div class="panel">
-        <h3>1. Add your YouTube video</h3>
-        <div class="field"><label>YouTube video URL</label><input id="yt-url" type="url" placeholder="https://www.youtube.com/watch?v=..."></div>
-        <div class="field"><label>How many short ideas?</label><select id="yt-count"><option>3</option><option>5</option><option>10</option></select></div>
-        <div class="field"><label>Short format</label><select id="yt-format"><option>Vertical 9:16</option><option>Square 1:1</option><option>Landscape 16:9</option></select></div>
-        <button class="btn" id="yt-create">Create repurposing project</button>
-        <div class="notice">This starter does not download or extract YouTube videos. For real clip creation, connect an authorized video import/transcription service or upload a video file you have rights to use.</div>
-      </div>
-      <div class="panel"><h3>What happens next?</h3><div class="project"><span>① Validate your link</span><span class="tag">Input</span></div><div class="project"><span>② Add transcript or authorized file</span><span class="tag">Source</span></div><div class="project"><span>③ Find strong moments</span><span class="tag">AI step</span></div><div class="project"><span>④ Edit and export Shorts</span><span class="tag">Output</span></div><p class="hint">No fake processing: real extraction, AI analysis and MP4 rendering require integrations.</p></div>
-    </div>
-  </section>
+ <section class="page active" id="page-home">
+  <div class="hero"><div class="eyebrow">Your AI content studio</div><h1>Turn videos into<br><span style="color:#38baff">scroll-stopping Shorts.</span></h1><p>Plan clips, choose an editing style and prepare captions for TikTok, Reels and YouTube Shorts.</p><button class="btn" data-go="youtube">＋ Create Shorts</button></div>
+  <div class="stats"><div class="stat"><span>Projects saved</span><strong id="stat-projects">0</strong></div><div class="stat"><span>Shorts planned</span><strong id="stat-shorts">0</strong></div><div class="stat"><span>Processing engine</span><strong style="font-size:16px;color:#ffd27a">Not connected</strong></div></div>
+  <div class="section-head"><div><h2>Creation tools</h2><p class="muted">Choose what you want to make.</p></div></div>
+  <div class="grid">
+   <div class="tool" data-go="youtube"><div class="tool-icon">🎬</div><h3>YouTube to Shorts</h3><p>Plan multiple short clips from an authorized source video.</p></div>
+   <div class="tool" data-go="faceless"><div class="tool-icon">✨</div><h3>Faceless Creator</h3><p>Plan an original video from a topic.</p></div>
+   <div class="tool" data-go="scripts"><div class="tool-icon">📝</div><h3>Script Studio</h3><p>Draft hooks, narration and captions.</p></div>
+  </div>
+  <div class="section-head"><h2>Recent projects</h2><button class="btn secondary" data-go="library">View all</button></div><div class="panel" id="recent"><div class="empty">No projects yet.</div></div>
+ </section>
 
-  <section class="page" id="page-faceless">
-    <div class="eyebrow">Idea to video</div><h1 style="margin:5px 0 8px">Faceless video creator</h1><p style="color:var(--muted);margin-top:0">Plan a short video without appearing on camera.</p>
-    <div class="form-grid">
-      <div class="panel">
-        <div class="field"><label>What is your video about?</label><textarea id="topic" placeholder="Example: 5 surprising facts about space..."></textarea></div>
-        <div class="field"><label>Content style</label><select id="style"><option>Interesting facts</option><option>Motivation</option><option>Storytelling</option><option>Business and technology</option><option>History</option><option>Educational</option></select></div>
-        <div class="field"><label>Duration</label><select id="duration"><option>30 seconds</option><option>45 seconds</option><option>60 seconds</option><option>90 seconds</option></select></div>
-        <div class="field"><label>Voice style (planning only)</label><select id="voice"><option>Confident narrator</option><option>Warm storyteller</option><option>Energetic presenter</option><option>Calm documentary</option></select></div>
-        <button class="btn" id="idea-create">Create video project</button>
-      </div>
-      <div class="panel"><h3>Your video workflow</h3><div class="project"><span>Script and hook</span><span class="tag">Planned</span></div><div class="project"><span>Scene visuals</span><span class="tag">Planned</span></div><div class="project"><span>Voiceover</span><span class="tag">Planned</span></div><div class="project"><span>Captions and export</span><span class="tag">Planned</span></div><div class="notice">This creates and saves a project brief. Connect text, image, voice and video APIs to generate actual media.</div></div>
+ <section class="page" id="page-youtube">
+  <div class="eyebrow">AI video repurposing</div><h1 style="margin:5px 0">YouTube to Shorts</h1><p class="muted">Set up a Shorts project from a video you own or have permission to repurpose.</p>
+  <div class="form-grid">
+   <div class="panel">
+    <h3>① Add your source video</h3>
+    <div class="field"><label>YouTube video URL</label><input id="yt-url" type="url" placeholder="https://www.youtube.com/watch?v=..."></div>
+    <div class="field"><label>Or select a video file you have rights to use</label><input id="video-file" type="file" accept="video/*"><div class="hint" id="file-name">No file selected. Large files may exceed free hosting limits.</div></div>
+    <div class="field"><label>Number of Shorts to create</label><select id="yt-count"><option value="3">3 Shorts</option><option value="5">5 Shorts</option><option value="10">10 Shorts</option></select></div>
+    <div class="field"><label>Video format</label><select id="yt-format"><option>Vertical 9:16 (recommended)</option><option>Square 1:1</option><option>Landscape 16:9</option></select></div>
+    <h3>② Choose a popular editing style</h3>
+    <div class="style-grid" id="styles">
+     <label class="style-option"><input type="radio" name="style" value="Podcast captions" checked> 🎙️ Podcast</label>
+     <label class="style-option"><input type="radio" name="style" value="Gaming highlights"> 🎮 Gaming</label>
+     <label class="style-option"><input type="radio" name="style" value="Motivational"> 🔥 Motivation</label>
+     <label class="style-option"><input type="radio" name="style" value="Storytelling"> 📖 Storytelling</label>
+     <label class="style-option"><input type="radio" name="style" value="Funny moments"> 😂 Funny moments</label>
+     <label class="style-option"><input type="radio" name="style" value="Facts and education"> 🧠 Facts / learning</label>
     </div>
-  </section>
+    <div class="field"><label>Caption appearance</label><select id="caption-style"><option>Bold animated keywords</option><option>Clean subtitles</option><option>Large outlined captions</option><option>Karaoke word highlighting</option></select></div>
+    <label class="style-option"><input id="add-emojis" type="checkbox" checked> Add relevant emojis in captions</label>
+    <div style="margin-top:17px"><button class="btn" id="yt-create">Create Shorts project</button></div>
+    <div class="notice warning">This version prepares and saves your editing brief only. It does not yet fetch YouTube video files, generate clips or export MP4s. We'll connect a secure processing backend in the next stage. A YouTube URL alone does not grant permission to download or reuse a video.</div>
+   </div>
+   <div class="panel">
+    <h3>How Sezable will process it</h3>
+    <div class="project"><span>① Source permission and import</span><span class="tag">Next</span></div>
+    <div class="project"><span>② Speech transcription</span><span class="tag">Next</span></div>
+    <div class="project"><span>③ Find engaging moments</span><span class="tag">Next</span></div>
+    <div class="project"><span>④ Add captions, emojis and effects</span><span class="tag">Next</span></div>
+    <div class="project"><span>⑤ Preview and export Shorts</span><span class="tag">Next</span></div>
+    <p class="hint">The goal is to produce several distinct vertical clips, each with its own hook and editing treatment.</p>
+    <div class="section-head"><h3>Project summary</h3></div><div class="result" id="yt-summary">Your editing choices will appear here.</div>
+   </div>
+  </div>
+ </section>
 
-  <section class="page" id="page-scripts">
-    <div class="eyebrow">Writing room</div><h1 style="margin:5px 0 8px">Script studio</h1><p style="color:var(--muted);margin-top:0">Create a structured script draft and save it to your workspace.</p>
-    <div class="panel">
-      <div class="field"><label>Topic or idea</label><input id="script-topic" placeholder="What should the video explain?"></div>
-      <div class="field"><label>Platform</label><select id="script-platform"><option>TikTok / Reels / Shorts</option><option>YouTube</option><option>Facebook</option></select></div>
-      <div class="field"><label>Tone</label><select id="script-tone"><option>Curious and engaging</option><option>Motivational</option><option>Educational</option><option>Storytelling</option></select></div>
-      <button class="btn" id="script-generate">Draft script</button>
-      <div class="section-head"><div><h2>Script draft</h2><p>Generated locally as a sample template, not by an AI model.</p></div><button class="btn secondary small" id="script-save">Save draft</button></div>
-      <div class="result" id="script-result">Your script draft will appear here.</div>
-    </div>
-  </section>
+ <section class="page" id="page-faceless">
+  <div class="eyebrow">Idea to video</div><h1>Faceless Creator</h1><div class="panel">
+   <div class="field"><label>Video topic</label><textarea id="topic" placeholder="Example: 5 surprising facts about space..."></textarea></div>
+   <div class="field"><label>Style</label><select id="faceless-style"><option>Interesting facts</option><option>Motivation</option><option>Storytelling</option><option>Technology</option><option>History</option><option>Education</option></select></div>
+   <div class="field"><label>Duration</label><select id="duration"><option>30 seconds</option><option>45 seconds</option><option>60 seconds</option><option>90 seconds</option></select></div>
+   <button class="btn" id="idea-create">Save video brief</button>
+   <div class="notice">This saves a plan, not a finished video. AI media generation will need a connected service.</div>
+  </div>
+ </section>
 
-  <section class="page" id="page-library">
-    <div class="eyebrow">Your workspace</div><h1 style="margin:5px 0 8px">My projects</h1><p style="color:var(--muted);margin-top:0">Projects are stored in this browser on this device.</p>
-    <div class="panel" id="project-list"><div class="empty">No saved projects yet.</div></div>
-  </section>
+ <section class="page" id="page-scripts">
+  <div class="eyebrow">Writing room</div><h1>Script Studio</h1><div class="panel">
+   <div class="field"><label>Topic</label><input id="script-topic" placeholder="What should your video explain?"></div>
+   <div class="field"><label>Tone</label><select id="script-tone"><option>Curious and engaging</option><option>Motivational</option><option>Educational</option><option>Storytelling</option></select></div>
+   <button class="btn" id="script-generate">Create sample script</button>
+   <div class="section-head"><h2>Draft</h2><button class="btn secondary" id="script-save">Save draft</button></div><div class="result" id="script-result">Your draft will appear here.</div>
+   <p class="hint">This is a basic sample template, not a connected AI model yet.</p>
+  </div>
+ </section>
 
-  <section class="page" id="page-settings">
-    <div class="eyebrow">Configuration</div><h1 style="margin:5px 0 8px">Settings & integrations</h1><p style="color:var(--muted);margin-top:0">Prepare the app for real AI-powered generation.</p>
-    <div class="panel"><h3>Integration checklist</h3>
-      <div class="project"><div><b>Authentication & database</b><div class="hint">Supabase or another backend for accounts and cloud projects.</div></div><span class="tag">Not connected</span></div>
-      <div class="project"><div><b>AI text generation</b><div class="hint">Secure server-side API for scripts and summaries.</div></div><span class="tag">Not connected</span></div>
-      <div class="project"><div><b>Text-to-speech</b><div class="hint">Voice generation provider.</div></div><span class="tag">Not connected</span></div>
-      <div class="project"><div><b>Video processing</b><div class="hint">Authorized uploads, transcription, rendering and export.</div></div><span class="tag">Not connected</span></div>
-      <div class="notice">Never paste private API keys into this page or browser code. Add them through secure server-side environment variables after a backend is configured.</div>
-    </div>
-    <p class="footer-note">Sezable.ai is an independent project concept. It is not affiliated with Viblo AI or YouTube.</p>
-  </section>
-  <div class="footer-note">Sezable.ai • Starter build • Your work stays in this browser until cloud storage is connected.</div>
+ <section class="page" id="page-library">
+  <div class="eyebrow">Workspace</div><h1>My Projects</h1><p class="muted">Saved in this browser on this device.</p><div class="panel" id="project-list"><div class="empty">No projects yet.</div></div>
+ </section>
+ <section class="page" id="page-settings">
+  <div class="eyebrow">Configuration</div><h1>Settings & integrations</h1><div class="panel">
+   <div class="project"><span>AI transcription and clip detection</span><span class="tag">Not connected</span></div>
+   <div class="project"><span>Video rendering (FFmpeg)</span><span class="tag">Not connected</span></div>
+   <div class="project"><span>Cloud storage and accounts</span><span class="tag">Not connected</span></div>
+   <div class="notice">Never put private API keys in this website's HTML or browser JavaScript. They must be stored securely on a backend.</div>
+  </div>
+ </section>
+ <div class="footer-note">Sezable.ai · Independent project · Your projects stay in this browser until cloud storage is connected.</div>
 </main>
 </div>
 <div class="toast" id="toast"></div>
 <script>
 const $=s=>document.querySelector(s);
-let projects=JSON.parse(localStorage.getItem('sezable_projects')||'[]');
-function save(){localStorage.setItem('sezable_projects',JSON.stringify(projects));renderProjects()}
-function toast(msg){const t=$('#toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2600)}
-function go(page){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+page));document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));$('#crumb').textContent=({home:'Dashboard',youtube:'YouTube to Shorts',faceless:'Faceless Creator',scripts:'Script Studio',library:'My Projects',settings:'Settings & integrations'})[page]||page;window.scrollTo({top:0,behavior:'smooth'})}
+let projects=[];try{projects=JSON.parse(localStorage.getItem('sezable_projects')||'[]')}catch(e){projects=[]}
+function toast(s){const t=$('#toast');t.textContent=s;t.style.display='block';setTimeout(()=>t.style.display='none',2600)}
+function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id==='page-'+p));document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===p));$('#crumb').textContent=({home:'Dashboard',youtube:'YouTube to Shorts',faceless:'Faceless Creator',scripts:'Script Studio',library:'My Projects',settings:'Settings'})[p]||p;window.scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
-function addProject(p){projects.unshift({...p,id:Date.now(),created:new Date().toLocaleString()});save();toast('Project saved to this device.')}
-function renderProjects(){const html=projects.length?projects.map(p=>`<div class="project"><div><b>${escapeHtml(p.title)}</b><div class="hint">${escapeHtml(p.type)} · ${escapeHtml(p.created)}</div></div><span class="tag">Draft</span></div>`).join(''):'<div class="empty">No projects yet. Create your first idea.</div>';$('#project-list').innerHTML=html;$('#recent').innerHTML=projects.slice(0,3).map(p=>`<div class="project"><div><b>${escapeHtml(p.title)}</b><div class="hint">${escapeHtml(p.type)}</div></div><span class="tag">Draft</span></div>`).join('')||'<div class="empty">No projects yet. Create your first idea.</div>';$('#stat-projects').textContent=projects.length;$('#stat-scripts').textContent=projects.filter(p=>p.type==='Script').length}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-$('#yt-create').addEventListener('click',()=>{const url=$('#yt-url').value.trim();if(!/^https?:\/\/(www\.)?(youtube\.com|youtu\.be)\//i.test(url)){toast('Please enter a valid YouTube URL.');return}addProject({title:'YouTube repurpose: '+url,type:'YouTube to Shorts',details:{url,count:$('#yt-count').value,format:$('#yt-format').value}});toast('Project brief created. Add an authorized source/transcript to continue.')});
-$('#idea-create').addEventListener('click',()=>{const topic=$('#topic').value.trim();if(!topic){toast('Enter a video topic first.');return}addProject({title:topic,type:'Faceless video',details:{style:$('#style').value,duration:$('#duration').value,voice:$('#voice').value}})});
-let currentScript='';
-$('#script-generate').addEventListener('click',()=>{const topic=$('#script-topic').value.trim();if(!topic){toast('Enter a topic first.');return}const tone=$('#script-tone').value;currentScript=`HOOK (first 3 seconds):\\n"What if I told you something surprising about ${topic.toLowerCase()}?"\\n\\nINTRODUCTION:\\nToday, we're exploring ${topic}. Stay until the end for the key takeaway.\\n\\nMAIN POINTS:\\n1. Introduce the most interesting fact or idea about ${topic}.\\n2. Explain why it matters in simple, clear language.\\n3. Add a concrete example or short story.\\n\\nENDING:\\n"Which part surprised you most? Follow for more."\\n\\nSTYLE: ${tone}\\nPLATFORM: ${$('#script-platform').value}\\n\\nNote: This is a starter script template. Connect an AI text model for researched, original scripts.`;$('#script-result').textContent=currentScript;toast('Sample script draft created.')});
-$('#script-save').addEventListener('click',()=>{if(!currentScript){toast('Draft a script first.');return}addProject({title:$('#script-topic').value||'Untitled script',type:'Script',details:{text:currentScript}})});
-renderProjects();
-if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){localStorage.setItem('sezable_projects',JSON.stringify(projects));const rows=projects.map(p=>`<div class="project"><div><b>${esc(p.title)}</b><div class="hint">${esc(p.type)} · ${esc(p.created)}</div></div><span class="tag">Brief saved</span></div>`).join('')||'<div class="empty">No projects yet.</div>';$('#project-list').innerHTML=rows;$('#recent').innerHTML=projects.slice(0,3).map(p=>`<div class="project"><b>${esc(p.title)}</b><span class="tag">${esc(p.type)}</span></div>`).join('')||'<div class="empty">No projects yet.</div>';$('#stat-projects').textContent=projects.length;$('#stat-shorts').textContent=projects.reduce((n,p)=>n+(p.count||0),0)}
+function add(p){projects.unshift({...p,created:new Date().toLocaleString()});render();toast('Project brief saved on this device.')}
+$('#video-file').addEventListener('change',()=>{$('#file-name').textContent=$('#video-file').files[0]?$('#video-file').files[0].name+' selected (not uploaded yet).':'No file selected.'});
+$('#yt-create').addEventListener('click',()=>{
+ const url=$('#yt-url').value.trim(),file=$('#video-file').files[0];
+ const valid=!url||/^https?:\/\/(www\.)?(youtube\.com|youtu\.be)\//i.test(url);
+ if(!valid){toast('Please enter a valid YouTube URL.');return}
+ if(!url&&!file){toast('Paste a YouTube link or choose a video file.');return}
+ const count=Number($('#yt-count').value),style=$('input[name="style"]:checked').value;
+ const p={title:file?file.name:'YouTube repurpose project',type:'YouTube to Shorts',count,details:{url:url||'Uploaded file selected',fileName:file?file.name:'',count,format:$('#yt-format').value,style,caption:$('#caption-style').value,emojis:$('#add-emojis').checked}};
+ add(p);$('#yt-summary').textContent=`Source: ${p.details.url}\nNumber of Shorts: ${count}\nFormat: ${p.details.format}\nEditing style: ${style}\nCaptions: ${p.details.caption}\nEmojis: ${p.details.emojis?'On':'Off'}\n\nSaved as a project brief. Video processing is not connected yet.`;
+});
+$('#idea-create').addEventListener('click',()=>{const topic=$('#topic').value.trim();if(!topic){toast('Enter a topic first.');return}add({title:topic,type:'Faceless video',count:0,details:{style:$('#faceless-style').value,duration:$('#duration').value}})});
+let current='';
+$('#script-generate').addEventListener('click',()=>{const t=$('#script-topic').value.trim();if(!t){toast('Enter a topic first.');return}current=`HOOK:\n"Here's something surprising about ${t}."\n\nINTRO:\nToday we're exploring ${t}. Stay until the end.\n\nMAIN POINTS:\n1. Introduce the key idea.\n2. Explain why it matters.\n3. Give a clear example.\n\nENDING:\n"What do you think? Follow for more."\n\nTone: ${$('#script-tone').value}\n\nStarter template — connect an AI service for original generated scripts.`;$('#script-result').textContent=current});
+$('#script-save').addEventListener('click',()=>{if(!current){toast('Create a draft first.');return}add({title:$('#script-topic').value||'Untitled script',type:'Script',count:0,details:{text:current}})});
+render();
+if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script>
 </body></html>
